@@ -28,7 +28,7 @@ import coil.compose.AsyncImage
 import coil.request.ImageRequest
 
 @Composable
-fun PantallaMainFotos() {
+fun PantallaMainFotos(modifier: Modifier) {
 
     var selectedTatto by remember {
         mutableStateOf<TattooData?>(null)
@@ -49,7 +49,7 @@ fun PantallaMainFotos() {
                     .data(tattoo.urlFoto)
                     .build(),
                 contentDescription = tattoo.contentDescription,
-                contentScale = ContentScale.Fit,
+                contentScale = ContentScale.Crop,
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(16.dp)
@@ -76,32 +76,32 @@ fun getImagenes(): List<TattooData> {
     return listOf(
         TattooData(
             "tattoo1",
-            "tattoo_image1",
+            "primera imagen",
             "https://i.pinimg.com/1200x/5d/fd/4f/5dfd4f40f59e199d857509401f7ef3f0.jpg"
         ),
         TattooData(
             "tattoo2",
-            "tattoo_image2",
+            "segunda imagen",
             "https://i.pinimg.com/736x/b9/f3/79/b9f3790486810fc8bedfc4ab93587e24.jpg"
         ),
         TattooData(
             "tattoo3",
-            "tattoo_image3",
+            "tercera imagen",
             "https://i.pinimg.com/1200x/5c/00/c6/5c00c659e6f91b73f40700847a5a3a4a.jpg"
         ),
         TattooData(
             "tattoo4",
-            "tattoo_image4",
+            "cuarta imagen",
             "https://i.pinimg.com/1200x/62/f6/d1/62f6d181b4b8de4ec8d11d443ed4ff26.jpg"
         ),
         TattooData(
             "tattoo5",
-            "tattoo_image5",
+            "quinta imagen",
             "https://i.pinimg.com/736x/5c/2c/b1/5c2cb1ab6fde1d2c0d97cb2c5eaa8a8b.jpg"
         ),
         TattooData(
             "tattoo6",
-            "tattoo_imagen6",
+            "sexta imagen",
             "https://i.pinimg.com/1200x/45/ba/56/45ba56fac7b9eb798b9d26d1886e15bf.jpg"
         )
     )
